@@ -10,4 +10,4 @@ Now that we have our dependencies installed we can create our server. The first 
 Next, we need to create an instance of Express: <pre>const app = express();</pre>
 Finally, we need to start our server on port 3000: <pre>app.listen(3000, () => console.log('App listening on port 3000');</pre>
 
-Our app is finally ready to start running. In the terminal run `node server.js` and you voila!
+Our app is finally ready to start running. In the terminal run `node server.js` and voila!
