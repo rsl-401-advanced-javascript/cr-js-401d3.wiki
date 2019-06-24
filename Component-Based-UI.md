@@ -1,0 +1,27 @@
+# React
+- Small, reusable pieces
+- JSX
+  - Not required, but recommended
+  - Can use JS expressions within
+  - JSX is an expression itself
+  - Specify attributes with strings or curly braces
+  - Escapes any embedded values, rendering injection attacks useless
+- React elements are immutable
+- React only updates the necessary children in the DOM
+- Components
+  - Separate, reusable chunks
+  - Function or class
+  - All components must be pure functions with respect to their props
+- Props
+  - The properties in the JSX snippet when instantiating a component
+- State is private and completely controlled by the component
+- A class component should always call the base constructor with props
+- Lifecycle methods
+  - Mounting
+    - componentDidMount
+    - Whenever the component is rendered to the DOM for the first time
+  - Unmounting
+    - ComponentWillUnmount
+    - Whenever the component is removed from the DOM
+- Bind `this` to methods
+- Pass a callback to setState instead of a new object
