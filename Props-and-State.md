@@ -1,0 +1,13 @@
+# Props and State
+- setState
+  - The legitimate way of updating state
+  - Merges the provided changes with the current state, only updating what is specified
+  - Takes an object or function
+- Functional Components
+  - Much easier to test
+  - Less code
+  - Possible future performance boost
+  - Reinforce use of best practices
+- Events
+  - Syntax is slightly different in React vs HTML
+  - Pass arguments either with arrow functions or .bind
