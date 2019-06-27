@@ -1,0 +1,18 @@
+# Component Composition
+- Component Lifecycle
+  - Mounting
+    - componentDidMount
+  - Updating
+    - shouldComponentUpdate
+    - componentDidUpdate
+  - Unmounting
+    - componentWillUnmount
+  - Others
+    - forceUpdate
+      - Use sparingly
+    - getDerivedStateFromError
+      - Use copiously
+- Higher Order Components
+  - A function that takes in a component and returns a new component
+- React Context
+  - Global state for components
