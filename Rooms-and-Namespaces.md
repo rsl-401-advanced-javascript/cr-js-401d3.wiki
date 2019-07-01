@@ -1,0 +1,11 @@
+# Rooms and Namespaces
+- Allow you to assign different endpoints or paths to sockets
+- Default '/'
+- Setup a custom namespace with io.of('/my-namespace') server-side
+- Setup a socket on a custom namespace with io('/my-namespace') client-side
+- Rooms are arbitrary channels sockets can subscribe to
+- Use socket.join('some room')
+- To emit to a room, io.to('some room').emit('some-event')
+- To leave a room, socket.leave('some room')
+- Each socket is automatically assigned to its own room by default
+- To send messages from the outside world use an adapter, (socket.io-redis, socket.io-emitter)
