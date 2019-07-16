@@ -1,0 +1,15 @@
+# React Native
+- Uses JSX, components, props, and state
+- create-react-native-app
+- View component can be used as a container component
+- Has built in basic components such as View, Image and Text
+- Style with CSS in JS
+- It seems to rely on flexbox for styling layout
+- Use the TextInput component for user input
+- Use the onPress event to handle touch input
+- React Native has Touchable components specifically for handling touch input
+- ScrollView can be used instead of View in order to allow the use of swipe and touch scrolling
+- React Native uses the fetch api and XMLHttpRequest api
+- Don't forget to catch the errors thrown by fetch or they will be dropped silently
+- It supports web sockets
+- Cookie based authentication is currently unstable
